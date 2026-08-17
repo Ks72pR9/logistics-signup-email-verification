@@ -1,0 +1,19 @@
+# logistics-signup-email-verification
+
+> Typed Node service that emails a verification link and classifies logistics signup review state.
+
+## What this repository proves
+
+User outcome: A typed signup boundary and review decision that can sit in front of any transactional mail transport.
+Use case: logistics-email-verification
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.email.send`
+
+Infrai capabilities used: email.send
+Runnable entry points: see README.md
+Verification sources: `test/logistics_signup.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
